@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MyCurrency",
+    "slug": "MyCurrency",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#0f172a"
+      }
+    }
+  }
+}
